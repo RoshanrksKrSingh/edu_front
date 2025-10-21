@@ -1,0 +1,16 @@
+/* small bootstrap / mui overrides */
+.MuiAppBar-root {
+  background: transparent;
+  box-shadow: none;
+}
+
+/* ensure MUI buttons don't have default text transform */
+.MuiButton-root {
+  text-transform: none;
+}
+
+/* remove copyright or footer default text if any */
+.footer {
+  font-size: 0.9rem;
+  color: rgba(0,0,0,0.6);
+}
